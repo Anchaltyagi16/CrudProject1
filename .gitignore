@@ -1,3 +1,18 @@
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ
+*.iml
+.idea/
+
+# Maven
+target/
+
+# MacOS
+.DS_Store
 /bin/
 /target/
 /build/

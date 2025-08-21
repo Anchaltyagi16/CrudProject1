@@ -1,4 +1,4 @@
-package com.preet.basic.model;
+package com.anchal.basic.model;
 
 public class Employee {
 	private Integer empNo;

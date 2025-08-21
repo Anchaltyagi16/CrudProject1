@@ -1,11 +1,10 @@
-package com.preet.basic.dao;
+package com.anchal.basic.dao;
 
-import com.preet.basic.model.Employee;
+import com.anchal.basic.dao.*;
+import com.anchal.basic.model.Employee;
 
 import java.sql.*;
 import java.util.*;
-
-import com.preet.basic.dao.*;
 
 
 public class EmployeeDeoImpl implements EmployeeDeo{

@@ -1,9 +1,9 @@
-package com.preet.basic.dao;
+package com.anchal.basic.dao;
 
 import java.sql.SQLException;
 import java.util.*;
 
-import com.preet.basic.model.Employee;
+import com.anchal.basic.model.Employee;
 
 public interface EmployeeDeo {
 	String addRecord(Employee employee) throws SQLException;  // NOT DEO but DAO 

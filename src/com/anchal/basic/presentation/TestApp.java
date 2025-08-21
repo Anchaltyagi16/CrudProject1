@@ -1,11 +1,12 @@
-package com.preet.basic.presentation;
+package com.anchal.basic.presentation;
 
 import java.sql.SQLException;
 import java.util.Scanner;
 
-import com.preet.basic.dao.EmployeeDeo;
-import com.preet.basic.dao.EmployeeDeoImpl;
-import com.preet.basic.model.Employee;
+import com.anchal.basic.dao.EmployeeDeo;
+import com.anchal.basic.dao.EmployeeDeoImpl;
+import com.anchal.basic.model.Employee;
+
 import java.util.*;
 
 public class TestApp {
